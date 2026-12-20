@@ -1,0 +1,21 @@
+Street Drag: additional vehicle credits
+
+Dodge Challenger by SDC PERFORMANCE™
+https://sketchfab.com/models/54d229c2c0ff4eac8bc872f50b25e36c
+https://creativecommons.org/licenses/by/4.0/
+Changes: adapted to use in the race; optimized geometry/textures and wheel rig where applicable.
+
+Tesla Model S Plaid by twr422
+https://sketchfab.com/models/2f23bc6da9d84630997ae3927469b5ca
+https://creativecommons.org/licenses/by/4.0/
+Changes: adapted to use in the race; optimized geometry/textures and wheel rig where applicable.
+
+Audi A4 Allroad by DisneyCars
+https://sketchfab.com/models/101fe36c91244631b2ce6c012520e85e
+https://creativecommons.org/licenses/by/4.0/
+Changes: adapted to use in the race; optimized geometry/textures and wheel rig where applicable.
+
+Mitsubishi Lancer Evo IX by Mona x Supercars
+https://sketchfab.com/models/e0646088011743639370003738d7013c
+https://creativecommons.org/licenses/by/4.0/
+Changes: adapted to use in the race; optimized geometry/textures and wheel rig where applicable.

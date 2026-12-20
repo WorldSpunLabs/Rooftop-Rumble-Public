@@ -1,4 +1,8 @@
-* text=auto
+# Keep release files byte-for-byte identical to the web build.
+* -text
+.gitattributes text eol=lf
+README.md text eol=lf
+ABOUT.en.md text eol=lf
 *.glb binary
 *.png binary
 *.jpg binary

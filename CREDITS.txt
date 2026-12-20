@@ -5,7 +5,14 @@ Game and original materials: world spun labs / VIA Papina Popa.
 Characters, environments, models, music and voice include AI-generated material.
 Base animation clips: Quaternius Universal Animation Libraries, CC0 1.0.
 https://quaternius.com/
-Manrope and Russo One fonts: SIL Open Font License (included in fonts/).
+Coupe 47: original game model, livery and engine loop for Rooftop Rumble.
+Street cars: SEAD, WHY20 and GETRA, supplied by the project owner.
+BMW M3 E30 model by Martin Trafas (CC BY 4.0); source, license and modifications: models/drag/E30-LICENSE.txt.
+Temporary E46 model source and attribution: models/drag/E46-SOURCE.txt.
+Lada Niva model by tiunov.se (CC BY 4.0); source, license and modifications: models/drag/NIVA-LICENSE.txt.
+Additional Street Drag models and changes: models/drag/FLEET-PUBLIC-CREDITS.txt.
+Non-commercial playtest only: Xiaomi SU7 and Toyota Camry source, licenses and modifications: models/drag/NONCOMMERCIAL-FLEET-CREDITS.txt.
+Manrope, Russo One and Roboto Condensed fonts: SIL Open Font License (included in fonts/).
 Babylon.js: Apache-2.0. https://github.com/BabylonJS/Babylon.js
 
 This build is provided to play. It does not grant permission to redistribute

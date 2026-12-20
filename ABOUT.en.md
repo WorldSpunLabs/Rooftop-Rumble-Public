@@ -4,9 +4,11 @@ A bear drummer, a horse in a coat, and a man with a score to settle with reality
 
 A small single-player fighter by **world spun labs** with one universal block, generous reaction windows, punches, kicks, heavy attacks, grabs, and a three-section energy meter. Land hits, build a combo, and spend your energy on a signature weapon or a super.
 
-- Six animated fighters and two routes of three fights each.
-- Ten illustrated arenas with textured 3D floors and grounded scenery, including a rooftop at night, IT Fest, a server room in crisis, a secret avocado plantation, and a yacht deck.
-- First-to-two matches, increasingly tough AI, and free play with all 36 fighter pairings, including blue-tinted mirror matches.
+- Eleven fighters in Free Play, plus two three-fight campaign routes.
+- Fourteen arenas, including day and night streets, a gym, a yacht and a riverside park.
+- Smash ’em All takes you through three street encounters and three floors of IT Tower. Move with WASD, jump with Space, block with Ctrl or F and use E at doors and lifts.
+- Try Street Drag, Arm Wrestling and Slap Battle from the mode prototypes menu.
+- First-to-two matches, increasingly tough AI, and free play with the full roster, including blue-tinted mirror matches.
 - 60-second rounds, guard stamina, a brief hold before each throw, and knockback from heavy hits.
 - Remappable keys, separate music and effects volume, and progress saved in your browser.
 

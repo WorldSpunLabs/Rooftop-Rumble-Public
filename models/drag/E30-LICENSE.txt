@@ -1,0 +1,5 @@
+[FREE] BMW M3 E30 by Martin Trafas (@TinoD2)
+Original: https://sketchfab.com/3d-models/free-bmw-m3-e30-ac3c7013434e403e8faff87948caf422
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Rooftop Rumble adaptation: removed emblem mesh faces and brake decal planes, simplified the tire appearance, resized textures, excluded the studio set, and combined rotating wheel parts at four wheel pivots. Exported to glTF binary.

@@ -1,0 +1,12 @@
+Street Drag: additional non-commercial playtest assets only.
+
+"Xiaomi SU7" by Mona x Supercars
+https://sketchfab.com/3d-models/xiaomi-su7-ca2cda599f5341068c992c9f44551bf9
+Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+Local asset: xiaomi-su7.glb. Changes: geometry optimization, axis alignment, separate wheel pivots.
+
+"2022 Toyota Camry (XV70) Hybrid" by Ddiaz Design
+https://sketchfab.com/3d-models/2022-toyota-camry-xv70-hybrid-032e14c718cb4e7e8fbd5b968cb79d04
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Upstream credit as listed by Ddiaz Design: Ghøst and slavaska (GTA V mod). Based on a Toyota model.
+Local asset: camry-xv70-local-v1.glb. Changes: simplified cabin, body preserved, axis alignment and separate wheel pivots. Adapted GLB distributed under CC BY-NC-SA 4.0, which applies to the Camry asset, not the rest of the game. No claim is made to third-party brands or parts of models outside the source licenses.
