@@ -1,5 +1,0 @@
-BMW M3 Coupe Aerokit (E46), temporary prototype placeholder.
-Sketchfab uploader: Mona x Supercars.
-https://sketchfab.com/3d-models/bmw-m3-coupe-aerokit-e46-0e75004e32764755b9ea2b53fd93c2e8
-Uploader identifies source as Need for Speed: Shift / Shift 2: Unleashed.
-Changes: coordinate normalization and wheel pivots; meshes and textures retained.

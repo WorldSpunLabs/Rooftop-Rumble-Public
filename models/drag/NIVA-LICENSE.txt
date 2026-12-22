@@ -1,5 +1,0 @@
-Lada Niva by tiunov.se
-https://sketchfab.com/3d-models/lada-niva-5a83c0cc63df418fa5bb9a2bf98dc9a6
-Creative Commons Attribution 4.0 International
-https://creativecommons.org/licenses/by/4.0/
-Modifications: simplified meshes, aligned chassis and rigged four wheel pivots for Rooftop Rumble.
